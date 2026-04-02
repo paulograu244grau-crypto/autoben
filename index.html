@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoBen Vistoria Particular</title>
+    <meta name="description" content="Vistoria cautelar e pesquisa de histórico veicular com foco em segurança, procedência e decisão de compra sem surpresas.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <div class="container header-inner">
+                <a class="brand" href="#inicio" aria-label="AutoBen Vistoria Particular">
+                    <img src="imagens/logo.jpg" alt="Logo da AutoBen Vistoria Particular">
+                </a>
+
+                <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Abrir menu">
+                <label class="nav-button" for="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+
+                <nav class="main-nav" aria-label="Navegação principal">
+                    <a href="#servicos">Serviços</a>
+                    <a href="#laudo">Laudo</a>
+                    <a href="#trabalhos">Trabalhos</a>
+                    <a href="#avaliacoes">Avaliações</a>
+                    <a href="#depoimentos">Depoimentos</a>
+                    <a href="#contato">Contato</a>
+                </nav>
+
+                <a class="button button-primary header-cta" href="#contato">Consultar Veículo</a>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero" id="inicio">
+                <div class="container hero-grid">
+                    <div class="hero-copy">
+                        <span class="eyebrow">Segurança técnica para comprar sem risco</span>
+                        <h1>Seu próximo veículo precisa passar por análise, não por sorte.</h1>
+                        <p>
+                            A AutoBen une vistoria cautelar técnica com pesquisa aprofundada de histórico veicular
+                            para revelar leilão, sinistro, recall, débitos, restrições e sinais estruturais que podem
+                            transformar uma compra em prejuízo.
+                        </p>
+
+                        <div class="hero-actions">
+                            <a class="button button-primary" href="#contato">Solicitar orçamento</a>
+                            <a class="button button-secondary" href="#servicos">Ver serviços</a>
+                        </div>
+
+                        <ul class="hero-highlights">
+                            <li>Pesquisa completa de histórico</li>
+                            <li>Laudo cautelar com parecer final</li>
+                            <li>Análise de chassi, motor, pintura e vidros</li>
+                        </ul>
+                    </div>
+
+                    <div class="hero-panel">
+                        <div class="hero-card hero-card-primary">
+                            <p class="card-label">O que avaliamos</p>
+                            <div class="metric-grid">
+                                <article>
+                                    <strong>Leilão</strong>
+                                    <span>Histórico documental validado</span>
+                                </article>
+                                <article>
+                                    <strong>Sinistro</strong>
+                                    <span>Indícios e registros relevantes</span>
+                                </article>
+                                <article>
+                                    <strong>Recall</strong>
+                                    <span>Pendências que afetam segurança</span>
+                                </article>
+                                <article>
+                                    <strong>Estrutura</strong>
+                                    <span>Longarinas, colunas e painéis</span>
+                                </article>
+                            </div>
+                        </div>
+
+                        <div class="hero-card hero-card-floating">
+                            <p class="card-label">Resultado objetivo</p>
+                            <h2>Aprovado, aprovado com apontamentos ou reprovado.</h2>
+                            <p>Você recebe um parecer claro para decidir com confiança antes de fechar negócio.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="trust-strip">
+                <div class="container trust-items">
+                    <div>
+                        <strong>Precisão técnica</strong>
+                        <span>Análise visual, estrutural e documental em conjunto</span>
+                    </div>
+                    <div>
+                        <strong>Decisão rápida</strong>
+                        <span>Informação organizada para reduzir dúvida na compra</span>
+                    </div>
+                    <div>
+                        <strong>Foco em procedência</strong>
+                        <span>Menos surpresa depois da assinatura</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section section-portfolio" id="trabalhos">
+                <div class="container">
+                    <div class="section-heading">
+                        <span class="eyebrow">Trabalhos realizados</span>
+                        <h2>Assista aos vídeos dos trabalhos realizados pela AutoBen e veja na prática a qualidade, o profissionalismo e a força de um atendimento que passa confiança do início ao fim.</h2>
+                    </div>
+
+                    <div class="portfolio-shell">
+                        <div class="portfolio-stage">
+                            <div class="portfolio-screen">
+                                <span class="portfolio-badge">Apresentação em destaque</span>
+                                <video
+                                    class="portfolio-player"
+                                    id="portfolio-player"
+                                    controls
+                                    autoplay
+                                    muted
+                                    playsinline
+                                    poster="imagens/propaganda.jpg"
+                                >
+                                    <source src="imagens/video1.mp4" type="video/mp4">
+                                    Seu navegador não suporta reprodução de vídeo.
+                                </video>
+                            </div>
+
+                            <div class="portfolio-stage-copy">
+                                <p class="portfolio-kicker" id="portfolio-kicker">Case em evidência</p>
+                                <h3 id="portfolio-title">Apresentação premium da vistoria realizada</h3>
+                                <p id="portfolio-description">Imagens em movimento para reforçar o cuidado visual, a organização do processo e o padrão de entrega aplicado em cada atendimento.</p>
+
+                                <div class="portfolio-proof">
+                                    <span>Impacto visual imediato</span>
+                                    <span>Captação real dos serviços</span>
+                                    <span>Conteúdo pronto para vender confiança</span>
+                                </div>
+
+                                <div class="portfolio-meta" aria-live="polite">
+                                    <article>
+                                        <strong id="portfolio-index">01</strong>
+                                        <span>Vídeo ativo</span>
+                                    </article>
+                                    <article>
+                                        <strong>04</strong>
+                                        <span>Projetos exibidos</span>
+                                    </article>
+                                    <article>
+                                        <strong>24h</strong>
+                                        <span>Atendimento ágil</span>
+                                    </article>
+                                </div>
+
+                                <div class="portfolio-actions">
+                                    <button class="button button-primary" type="button" id="portfolio-next">Próximo vídeo</button>
+                                    <a class="button button-secondary" href="https://wa.me/555499592232" target="_blank" rel="noopener noreferrer">Chamar no WhatsApp</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-list" id="portfolio-list" aria-label="Lista de vídeos dos trabalhos">
+                            <button
+                                class="portfolio-item is-active"
+                                type="button"
+                                data-video="imagens/video1.mp4"
+                                data-title="Apresentação premium da vistoria realizada"
+                                data-kicker="Case em evidência"
+                                data-description="Imagens em movimento para reforçar o cuidado visual, a organização do processo e o padrão de entrega aplicado em cada atendimento."
+                            >
+                                <span class="portfolio-thumb">
+                                    <video muted autoplay loop playsinline preload="metadata">
+                                        <source src="imagens/video1.mp4" type="video/mp4">
+                                    </video>
+                                </span>
+                                <span class="portfolio-item-number">01</span>
+                                <span class="portfolio-item-copy">
+                                    <strong>Vistoria em destaque</strong>
+                                    <small>Entrega visual com acabamento profissional</small>
+                                </span>
+                            </button>
+
+                            <button
+                                class="portfolio-item"
+                                type="button"
+                                data-video="imagens/video2.mp4"
+                                data-title="Sequência visual do processo em andamento"
+                                data-kicker="Cobertura do serviço"
+                                data-description="A apresentação mostra ritmo, atenção aos detalhes e uma leitura clara do trabalho feito pela empresa em campo."
+                            >
+                                <span class="portfolio-thumb">
+                                    <video muted autoplay loop playsinline preload="metadata">
+                                        <source src="imagens/video2.mp4" type="video/mp4">
+                                    </video>
+                                </span>
+                                <span class="portfolio-item-number">02</span>
+                                <span class="portfolio-item-copy">
+                                    <strong>Processo acompanhado</strong>
+                                    <small>Registro dinâmico da execução</small>
+                                </span>
+                            </button>
+
+                            <button
+                                class="portfolio-item"
+                                type="button"
+                                data-video="imagens/video3.mp4"
+                                data-title="Resultado visual para reforçar confiança na contratação"
+                                data-kicker="Resultado apresentado"
+                                data-description="Um vídeo pensado para causar impacto rápido, valorizando o padrão da empresa e transmitindo segurança logo no primeiro contato."
+                            >
+                                <span class="portfolio-thumb">
+                                    <video muted autoplay loop playsinline preload="metadata">
+                                        <source src="imagens/video3.mp4" type="video/mp4">
+                                    </video>
+                                </span>
+                                <span class="portfolio-item-number">03</span>
+                                <span class="portfolio-item-copy">
+                                    <strong>Entrega com autoridade</strong>
+                                    <small>Conteúdo para comunicar credibilidade</small>
+                                </span>
+                            </button>
+
+                            <button
+                                class="portfolio-item"
+                                type="button"
+                                data-video="imagens/video4.mp4"
+                                data-title="Fechamento da apresentação com presença de marca"
+                                data-kicker="Fecho institucional"
+                                data-description="Último destaque da sequência para consolidar a percepção de qualidade, padrão visual e experiência entregue pela AutoBen."
+                            >
+                                <span class="portfolio-thumb">
+                                    <video muted autoplay loop playsinline preload="metadata">
+                                        <source src="imagens/video4.mp4" type="video/mp4">
+                                    </video>
+                                </span>
+                                <span class="portfolio-item-number">04</span>
+                                <span class="portfolio-item-copy">
+                                    <strong>Marca em movimento</strong>
+                                    <small>Encerramento forte da vitrine</small>
+                                </span>
+                            </button>
+                        </div>
+
+                        <div class="portfolio-cta-strip">
+                            <div>
+                                <strong>Quer esse mesmo padrão de análise no seu veículo?</strong>
+                                <p>Fale agora com a AutoBen e receba orientação rápida para vistoria cautelar e pesquisa de histórico.</p>
+                            </div>
+                            <a class="button button-primary" href="https://wa.me/555499592232" target="_blank" rel="noopener noreferrer">Solicitar análise agora</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section section-steps">
+                <div class="container">
+                    <div class="section-heading narrow">
+                        <span class="eyebrow">Como funciona</span>
+                        <h2>Fluxo direto para atender rápido e com clareza.</h2>
+                    </div>
+
+                    <div class="steps-grid">
+                        <article class="step-card">
+                            <span>01</span>
+                            <h3>Envio dos dados</h3>
+                            <p>Você informa o veículo e o tipo de análise necessária.</p>
+                        </article>
+                        <article class="step-card">
+                            <span>02</span>
+                            <h3>Inspeção e pesquisa</h3>
+                            <p>Executamos a vistoria técnica e o levantamento do histórico documental.</p>
+                        </article>
+                        <article class="step-card">
+                            <span>03</span>
+                            <h3>Parecer final</h3>
+                            <p>Você recebe o laudo com visão objetiva para negociar com segurança.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section section-testimonials" id="depoimentos">
+                <div class="container">
+                    <div class="section-heading">
+                        <span class="eyebrow">Confiança construída na prática</span>
+                        <h2>Quem vê a clareza do processo entende rápido o valor de contratar antes de fechar negócio.</h2>
+                    </div>
+
+                    <div class="testimonials-grid">
+                        <article class="testimonial-card">
+                            <p>"A vistoria mostrou apontamentos estruturais que eu não tinha percebido. Evitei fechar um negócio ruim."</p>
+                            <strong>Cliente particular</strong>
+                        </article>
+                        <article class="testimonial-card">
+                            <p>"A pesquisa de histórico trouxe restrições que mudaram completamente minha decisão de compra."</p>
+                            <strong>Comprador de seminovo</strong>
+                        </article>
+                        <article class="testimonial-card highlight">
+                            <p>"Quando o laudo vem claro, a negociação fica objetiva. Isso passa muita credibilidade para quem contrata."</p>
+                            <strong>Atendimento consultivo</strong>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section section-reviews" id="avaliacoes">
+                <div class="container">
+                    <div class="section-heading">
+                        <span class="eyebrow">Avaliações dos clientes</span>
+                        <h2>Veja o que os clientes dizem sobre a AutoBen e descubra por que nosso atendimento gera confiança, impacto e decisão com mais segurança.</h2>
+                    </div>
+
+                    <div class="reviews-summary" aria-live="polite">
+                        <article>
+                            <strong id="review-count">0</strong>
+                            <span>Avaliações arquivadas</span>
+                        </article>
+                        <article>
+                            <strong id="review-average">0,0</strong>
+                            <span>Média geral</span>
+                        </article>
+                        <article>
+                            <strong id="review-last-date">-</strong>
+                            <span>Último envio</span>
+                        </article>
+                    </div>
+
+                    <div class="reviews-layout">
+                        <form class="review-form" id="review-form">
+                            <h3>Enviar avaliação</h3>
+
+                            <div class="review-form-grid">
+                                <label>
+                                    Nome
+                                    <input type="text" id="review-name" required placeholder="Seu nome">
+                                </label>
+                                <label>
+                                    Cidade
+                                    <input type="text" id="review-city" placeholder="Ex.: Bento Gonçalves">
+                                </label>
+                            </div>
+
+                            <label>
+                                Comentário
+                                <textarea id="review-text" rows="5" required placeholder="Conte como foi sua experiência com a AutoBen"></textarea>
+                            </label>
+
+                            <div class="review-rating" aria-label="Nota por estrelas">
+                                <span>Sua nota</span>
+                                <div class="stars" id="star-picker">
+                                    <button type="button" class="star-btn" data-value="1" aria-label="1 estrela">★</button>
+                                    <button type="button" class="star-btn" data-value="2" aria-label="2 estrelas">★</button>
+                                    <button type="button" class="star-btn" data-value="3" aria-label="3 estrelas">★</button>
+                                    <button type="button" class="star-btn" data-value="4" aria-label="4 estrelas">★</button>
+                                    <button type="button" class="star-btn" data-value="5" aria-label="5 estrelas">★</button>
+                                </div>
+                                <input type="hidden" id="review-stars" value="5">
+                            </div>
+
+                            <label>
+                                Foto ou vídeo
+                                <input type="file" id="review-media" accept="image/*,video/*">
+                            </label>
+
+                            <p class="review-form-note" id="review-form-note">As avaliações serão arquivadas online assim que o backend estiver configurado.</p>
+
+                            <button class="button button-primary" type="submit">Publicar avaliação</button>
+                        </form>
+
+                        <div class="reviews-archive">
+                            <div class="reviews-toolbar">
+                                <label for="review-sort">Ordenar por</label>
+                                <select id="review-sort" aria-label="Ordenar avaliações">
+                                    <option value="recentes">Mais recentes</option>
+                                    <option value="melhores">Melhor avaliadas</option>
+                                </select>
+                            </div>
+
+                            <div class="reviews-tabs" role="tablist" aria-label="Filtrar tipo de avaliação">
+                                <button class="review-tab is-active" type="button" role="tab" aria-selected="true" data-tab="todas">Todas</button>
+                                <button class="review-tab" type="button" role="tab" aria-selected="false" data-tab="comentarios">Comentários</button>
+                                <button class="review-tab" type="button" role="tab" aria-selected="false" data-tab="fotos">Fotos</button>
+                                <button class="review-tab" type="button" role="tab" aria-selected="false" data-tab="videos">Vídeos</button>
+                            </div>
+
+                            <div class="reviews-grid" id="reviews-grid"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section section-contact" id="contato">
+                <div class="container contact-panel">
+                    <div>
+                        <span class="eyebrow">Pronto para avaliar o veículo?</span>
+                        <h2>Peça sua análise e receba um direcionamento técnico antes de fechar negócio.</h2>
+                        <p>Use os canais abaixo para orçamento, agendamento ou envio dos dados do veículo.</p>
+                    </div>
+
+                    <div class="contact-cards">
+                        <a class="contact-card" href="mailto:autobenvistoriacautelar@gmail.com">
+                            <strong>E-mail</strong>
+                            <span>autobenvistoriacautelar@gmail.com</span>
+                        </a>
+                        <a class="contact-card" href="tel:+555499592232">
+                            <strong>Telefone</strong>
+                            <span>+55 54 9959-2232</span>
+                        </a>
+                        <a class="contact-card" href="#inicio">
+                            <strong>Atendimento rápido</strong>
+                            <span>Retorne ao topo e solicite seu orçamento</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container footer-grid">
+                <div>
+                    <img class="footer-logo" src="imagens/logo.jpg" alt="Logo da AutoBen Vistoria Particular">
+                    <p>Vistoria cautelar e pesquisa de histórico para decisões de compra mais seguras.</p>
+                </div>
+
+                <div>
+                    <strong>Links rápidos</strong>
+                    <a href="#servicos">Serviços</a>
+                    <a href="#laudo">Laudo</a>
+                    <a href="#trabalhos">Trabalhos</a>
+                    <a href="#avaliacoes">Avaliações</a>
+                    <a href="#contato">Contato</a>
+                </div>
+
+                <div>
+                    <strong>Contato</strong>
+                    <a href="mailto:autobenvistoriacautelar@gmail.com">autobenvistoriacautelar@gmail.com</a>
+                    <a href="tel:+555499592232">+55 54 9959-2232</a>
+                    <a href="https://www.instagram.com/autoben_vistoriacautelar?igsh=MTJzZmhsenhzNnZuYQ==" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://wa.me/555499592232" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                </div>
+
+                <div>
+                    <strong>Políticas</strong>
+                    <a href="#">Política de Privacidade</a>
+                    <a href="#">Termos de Uso</a>
+                    <a href="#">Política de Cookies</a>
+                </div>
+            </div>
+
+            <div class="container footer-creator" aria-label="Contato do criador do site">
+                <img class="creator-logo" src="imagens/logo2.jpg" alt="Logo do criador do site">
+
+                <div class="creator-info">
+                    <strong>Criador do site</strong>
+                    <a href="https://www.instagram.com/xispimtec?igsh=OXUxdmM5OTczb2N4" target="_blank" rel="noopener noreferrer">Instagram oficial</a>
+                    <a href="https://wa.me/554791859972" target="_blank" rel="noopener noreferrer">Contato do criador: +55 47 9185-9972</a>
+                </div>
+            </div>
+        </footer>
+
+        <a
+            class="whatsapp-float"
+            href="https://wa.me/555499592232"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Falar no WhatsApp"
+        >
+            <span class="whatsapp-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" role="img">
+                    <path d="M16.01 3.2C8.92 3.2 3.2 8.88 3.2 15.9c0 2.25.59 4.45 1.72 6.38L3 29l6.96-1.83a12.86 12.86 0 0 0 6.05 1.53h.01c7.08 0 12.8-5.68 12.8-12.8 0-3.42-1.35-6.64-3.78-9.06a12.69 12.69 0 0 0-9.03-3.64Zm0 23.32h-.01a10.6 10.6 0 0 1-5.4-1.48l-.39-.23-4.13 1.08 1.1-4.02-.25-.41a10.42 10.42 0 0 1-1.61-5.57c0-5.8 4.72-10.52 10.69-10.52 2.84 0 5.52 1.1 7.52 3.1a10.5 10.5 0 0 1 3.15 7.45c0 5.8-4.72 10.6-10.67 10.6Zm5.88-7.95c-.32-.16-1.88-.92-2.17-1.03-.29-.11-.5-.16-.71.16-.21.31-.81 1.03-.99 1.24-.18.21-.37.24-.69.08-.32-.16-1.34-.49-2.55-1.56-.95-.84-1.59-1.88-1.78-2.2-.18-.31-.02-.48.14-.64.14-.14.32-.37.48-.55.16-.18.21-.31.32-.52.11-.21.05-.39-.03-.55-.08-.16-.71-1.72-.98-2.36-.25-.6-.51-.52-.71-.53h-.61c-.21 0-.55.08-.84.39-.29.31-1.11 1.08-1.11 2.63 0 1.55 1.13 3.06 1.29 3.27.16.21 2.22 3.38 5.39 4.74.75.32 1.34.51 1.8.65.76.24 1.46.21 2.01.13.61-.09 1.88-.77 2.15-1.51.26-.74.26-1.37.18-1.51-.08-.14-.29-.21-.61-.37Z"></path>
+                </svg>
+            </span>
+            <span class="whatsapp-text">Chamar no WhatsApp</span>
+        </a>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="backend-config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
